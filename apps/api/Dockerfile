@@ -4,7 +4,7 @@ ENV PNPM_HOME=/pnpm
 ENV PATH=$PNPM_HOME:$PATH
 
 # renovate: datasource=npm depName=corepack
-ARG COREPACK_VERSION=0.36.0
+ARG COREPACK_VERSION=0.37.0
 RUN npm install --global corepack@$COREPACK_VERSION \
   && corepack enable
 
